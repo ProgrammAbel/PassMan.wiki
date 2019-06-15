@@ -42,8 +42,6 @@ For macOS:
 4. Follow instructions on [README](README.md)
 
 For Windows:
-There are a plethora of ways to go about installing PassMan on Windows. I'm still trying to figure out how to configure WSL to do it, but in the meantime this is how the people over at PyGObject recommends to do:
-
 1. Go to http://www.msys2.org/ and download the x86_64 installer
 2. Follow the instructions on the page for setting up the basic environment
 3. Run `C:\msys64\mingw64.exe` - a terminal window should pop up
