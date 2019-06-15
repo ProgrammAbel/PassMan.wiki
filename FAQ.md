@@ -48,3 +48,7 @@ For Windows:
 4. Execute `pacman -Suy`
 5. Execute `pacman -S mingw-w64-x86_64-gtk3 mingw-w64-x86_64-python3 mingw-w64-x86_64-python3-gobject`
 6. To test that GTK 3 is working you can run `gtk3-demo`
+7. Follow instructions on [README](README.md)
+
+### Do you have an online version?
+[Yes I do!](https://passman.abelbinoop.repl.run)
