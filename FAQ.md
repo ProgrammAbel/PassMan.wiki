@@ -42,8 +42,11 @@ For macOS:
 4. Follow instructions on [README](README.md)
 
 For Windows:
-There are a plethora of ways to go about installing PassMan on Windows. This is the way I did it, but it requires Windows 10
-1. Install "Ubuntu" from the Microsoft Store.
-2. Open it and follow the instructions.
-3. Excecute `sudo apt update` to make sure you are up-to-date
-4. Excecute
+There are a plethora of ways to go about installing PassMan on Windows. I'm still trying to figure out how to configure WSL to do it, but in the meantime this is how the people over at PyGObject recommends to do:
+
+1. Go to http://www.msys2.org/ and download the x86_64 installer
+2. Follow the instructions on the page for setting up the basic environment
+3. Run `C:\msys64\mingw64.exe` - a terminal window should pop up
+4. Execute `pacman -Suy`
+5. Execute `pacman -S mingw-w64-x86_64-gtk3 mingw-w64-x86_64-python3 mingw-w64-x86_64-python3-gobject`
+6. To test that GTK 3 is working you can run `gtk3-demo`
