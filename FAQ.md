@@ -13,6 +13,7 @@ Here's how it works:
 Since that procedure happens every time, you're guaranteed to get the same password when you use the same website and master password.
 
 ### What platforms does it support?
+Currently, only Linux is fully supported. I'm working on macOS and Windows releases.
 
 For Debian:
 1. Open a terminal
@@ -33,8 +34,6 @@ For openSUSE:
 1. Open a terminal
 2. Execute `sudo zypper install python3-gobject gtk3`
 3. Follow instructions on [README](README.md)
-
-Windows and macOS support is in the works.
 
 ### Do you have an online version?
 [Yes I do!](https://passman.abelbinoop.repl.run)
