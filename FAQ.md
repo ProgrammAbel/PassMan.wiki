@@ -34,13 +34,7 @@ For openSUSE:
 2. Execute `sudo zypper install python3-gobject gtk3`
 3. Follow instructions on [README](README.md)
 
-For macOS:
-1. Go to https://brew.sh/ and install homebrew
-2. Open a terminal
-3. Execute `brew install pygobject3 gtk+3`
-4. Follow instructions on [README](README.md)
-
-Windows support is in the works.
+Windows and macOS support is in the works.
 
 ### Do you have an online version?
 [Yes I do!](https://passman.abelbinoop.repl.run)
