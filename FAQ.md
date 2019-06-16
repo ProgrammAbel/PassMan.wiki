@@ -13,7 +13,6 @@ Here's how it works:
 Since that procedure happens every time, you're guaranteed to get the same password when you use the same website and master password.
 
 ### What platforms does it support?
-Technically, all platforms are supported, but only Linux and macOS gets "real" support.
 
 For Debian:
 1. Open a terminal
@@ -41,14 +40,7 @@ For macOS:
 3. Execute `brew install pygobject3 gtk+3`
 4. Follow instructions on [README](README.md)
 
-For Windows:
-1. Go to http://www.msys2.org/ and download the x86_64 installer
-2. Follow the instructions on the page for setting up the basic environment
-3. Run `C:\msys64\mingw64.exe` - a terminal window should pop up
-4. Execute `pacman -Suy`
-5. Execute `pacman -S mingw-w64-x86_64-gtk3 mingw-w64-x86_64-python3 mingw-w64-x86_64-python3-gobject`
-6. To test that GTK 3 is working you can run `gtk3-demo`
-7. Follow instructions on [README](README.md)
+Windows support is in the works.
 
 ### Do you have an online version?
 [Yes I do!](https://passman.abelbinoop.repl.run)
