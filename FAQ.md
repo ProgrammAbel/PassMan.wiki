@@ -13,7 +13,7 @@ Here's how it works:
 Since that procedure happens every time, you're guaranteed to get the same password when you use the same website and master password.
 
 ### What platforms does it support?
-Currently, only Linux is fully supported. I'm working on macOS and Windows releases, but in the meantime you can install the [command-line version](Command-Line Version) or use the online version (see below.)
+Currently, only Linux is fully supported. I'm working on macOS and Windows releases, but in the meantime you can install the [command-line version]("Command-Line Version") or use the online version (see below.)
 
 For Debian:
 1. Open a terminal
