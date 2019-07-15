@@ -6,10 +6,10 @@ No, they aren't totally foolproof. Nothing is really. But a computer is estimate
 
 ### How can PassMan work without storing anything?
 Here's how it works:
-1. It first concatenates your master password and website like this: example.compassword. This process is called salting.
-2. Then, it hashes that with SHA 256, giving you something like this: a20719fc44216ab044b67b4ca29d30e833fe595b524f7c839b08103bf6164236
-3. Then ASCII 85 is used to encode that, giving you this: U\'DS66m6<L7(.G9U7F"%1]CN];GV[mRg9Qep(ftQ
-4. Finally, it's cut down to 15 characters, giving you the final password: U'DS66m6<L7(.G9
+1. It first concatenates your master password and website like this: `example.compassword`. This process is called salting.
+2. Then, it hashes that with SHA 256, giving you something like this: `a20719fc44216ab044b67b4ca29d30e833fe595b524f7c839b08103bf6164236`
+3. Then ASCII 85 is used to encode that, giving you this: `U\'DS66m6<L7(.G9U7F"%1]CN];GV[mRg9Qep(ftQ`
+4. Finally, it's cut down to 15 characters, giving you the final password: `U'DS66m6<L7(.G9`
 Since that procedure happens every time, you're guaranteed to get the same password when you use the same website and master password.
 
 ### What platforms does it support?
