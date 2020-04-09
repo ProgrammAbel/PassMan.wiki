@@ -13,27 +13,7 @@ Here's how it works:
 Since that procedure happens every time, you're guaranteed to get the same password when you use the same website and master password.
 
 ### What platforms does it support?
-Currently, only Linux is fully supported. I'm working on macOS and Windows releases, but in the meantime you can install the command-line version or use the online version (see below.)
-
-For Debian:
-1. Open a terminal
-2. Execute `sudo apt install python3-gi python3-gi-cairo gir1.2-gtk-3.0`
-3. Follow instructions on [README](README.md)
-
-For Fedora:
-1. Open a terminal
-2. Execute `sudo dnf install python3-gobject gtk3`
-3. Follow instructions on [README](README.md)
-
-For Arch Linux:
-1. Open a terminal
-2. Execute `sudo pacman -S python-gobject gtk3`
-3. Follow instructions on [README](README.md)
-
-For openSUSE:
-1. Open a terminal
-2. Execute `sudo zypper install python3-gobject gtk3`
-3. Follow instructions on [README](README.md)
+It's available for Windows, macOS and Linux. There are no prerequisites needed - go to the [Releases](https://github.com/ProgrammAbel/PassMan/releases) section to download the installers.
 
 ### Do you have an online version?
 [Yes I do!](https://passman.abelbinoop.repl.run)
