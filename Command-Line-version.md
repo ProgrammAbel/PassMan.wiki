@@ -1,4 +1,4 @@
-With the release of PassMan 1.0, a graphical user interface replaced the command-line tool. This leaves no immediately obvious way to get the command-line version, which probably doesn't matter to many. But right now Windows and macOS users can't get the GUI version, so this is their only offline choice.
+With the release of PassMan 1.0, a graphical user interface replaced the command-line tool. This leaves no immediately obvious way to get the command-line version, which probably doesn't matter to many. But some may want to have the reliability of the command-line version, or want to use it as a module.
 
 ### Git Method
 One way of getting the old version back is by cloning the repo as usual, but afterwards excecute
